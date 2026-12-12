@@ -14,6 +14,8 @@ cask "miri" do
 
   app "Miri.app"
 
+  uninstall quit: "io.github.samanyudas.miri"
+
   zap trash: [
     "~/Library/Application Support/Miri",
     "~/Library/Preferences/io.github.samanyudas.miri.plist",
