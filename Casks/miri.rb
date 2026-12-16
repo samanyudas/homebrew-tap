@@ -1,8 +1,8 @@
 cask "miri" do
   arch arm: "arm64"
 
-  version "0.1.3"
-  sha256 "895404291b9216b3a1ab7fd77f1f0d56a1ab3c8a3c21064d2d17c18b0e117b21"
+  version "0.1.4"
+  sha256 "810ecfa54c74efc4b4d4dd683bf1a014c8b39bf01124f04b35cef22fce120e3c"
 
   url "https://releases.miriwm.app/v#{version}/Miri-#{version}.dmg"
   name "Miri"
